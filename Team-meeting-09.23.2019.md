@@ -1,4 +1,4 @@
-__Meeting Duration__ : 50 min.
+__Meeting Duration__ : 1 hr.
 
 __Progress since last meeting__ : 
  - Got Laravel Set up on every member's machine.
