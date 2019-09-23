@@ -10,3 +10,4 @@ __Actions taken/discussed__ :
 __Things to accomplish till next meeting__ : 
  - Get the PHP framework set up. 
  - Get the Project Plan ready. 
+ - Specify roles for each member of the team.
