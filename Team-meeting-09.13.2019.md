@@ -1,5 +1,7 @@
 __Meeting Duration__ : 50 min.
 
+__Attendees__ : Entire Team.
+
 __Progress since last meeting__ : 
  - Basic user stories developed. 
 
