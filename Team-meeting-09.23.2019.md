@@ -1,5 +1,7 @@
 __Meeting Duration__ : 1 hr.
 
+__Attendees__ : Entire Team.
+
 __Progress since last meeting__ : 
  - Got Laravel Set up on every member's machine.
  - Have a very basic Laravel website up on server. 
