@@ -1,6 +1,8 @@
 __Meeting Duration__ : 1 hr 30 min.
 
-__Progress since last meeting__ : No progress to list, this was our first meeting with the customer. 
+__Attendees__ : Entire Team and the client.
+
+__Progress since last meeting__ : No progress to list, this was our first meeting with the client. 
 
 __Actions taken/discussed__ : 
  - Discussed the basic goals of the project.
