@@ -1,6 +1,6 @@
 __Meeting Duration__ : 40 min.
 
-_Attendees__ : Entire Team.
+__Attendees__ : Entire Team.
 
 __Progress since last meeting__ : 
  - Got the user stories approved.  
