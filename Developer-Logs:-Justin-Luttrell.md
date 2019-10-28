@@ -53,9 +53,22 @@
 * Met with team to begin architecture assignment
 * Completed high level design and began the document
 > Midterms are the next couple of weeks, so it will be hard to spend a lot of time on coding the project.
+ 
+***
 
 ## 10.17.19
 * Completed the architecture assignment
 * Put presentation together.
 > Our group won't present until Wednesday 10/23 so we will need to meet again to practice
 
+***
+
+## 10.22.19
+* Practiced architecture presentation
+> I will be presenting on the user interface portion along with the current state and future plans of the project. Now that the requirements and architecture have been worked out I will be able to start implementing some of the user stories.
+
+***
+
+## 10.28.19
+* Met with team to discuss current state of project
+> Tom has put some examples together that will make implementing features in PHP easier. I will likely be working with Josh to improve the user interface.
