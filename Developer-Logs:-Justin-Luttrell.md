@@ -54,4 +54,8 @@
 * Completed high level design and began the document
 > Midterms are the next couple of weeks, so it will be hard to spend a lot of time on coding the project.
 
+## 10.17.19
+* Completed the architecture assignment
+* Put presentation together.
+> Our group won't present until Wednesday 10/23 so we will need to meet again to practice
 
