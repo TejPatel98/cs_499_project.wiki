@@ -45,4 +45,4 @@
 
 ### 10.2.19
 * Started reading into PHP
-> The back-end of our project will be in PHP so it is vital to learn. Will be able to use knowledge of HTML, CSS, & Javascript for any front-end development.
+> The back-end of our project will be in PHP so it is vital to learn. The syntax seems pretty similar to C/C++ Will be able to use knowledge of HTML, CSS, & Javascript for any front-end development. 
