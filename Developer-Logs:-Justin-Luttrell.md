@@ -40,3 +40,9 @@
 * All met with client
 * Discussed the project plan. 
 > We will be sending a copy of the requirements document to James once finished to ensure we are on the right track with what is expected of the project.
+
+***
+
+### 10.2.19
+* Started reading into PHP
+> The back-end of our project will be in PHP so it is vital to learn. Will be able to use knowledge of HTML, CSS, & Javascript for any front-end development.
