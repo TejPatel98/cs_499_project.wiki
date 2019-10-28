@@ -43,6 +43,15 @@
 
 ***
 
-### 10.2.19
+### 10.4.19
 * Started reading into PHP
 > The back-end of our project will be in PHP so it is vital to learn. The syntax seems pretty similar to C/C++ Will be able to use knowledge of HTML, CSS, & Javascript for any front-end development. 
+
+***
+
+### 10.9.19
+* Met with team to begin architecture assignment
+* Completed high level design and began the document
+> Midterms are the next couple of weeks, so it will be hard to spend a lot of time on coding the project.
+
+
