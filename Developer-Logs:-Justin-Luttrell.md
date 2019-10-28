@@ -6,4 +6,11 @@
 ***
 
 
+### 9.13.19
+* First meeting with team to discuss project w/o client
+* Contributed to discussion of User Stories
+* Will need to setup development environment for project
+> Discussing the project, we all made sure we agreed on what the big user stories will be.
+
+
  
