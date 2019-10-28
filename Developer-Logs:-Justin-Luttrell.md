@@ -34,3 +34,9 @@
 * Worked on the project plan
 > Made significant progress on requirements document. There are some discrepancies as to how the project will get the options for the project. Will be able to clear this up in the biweekly meeting with Don tomorrow.
 
+***
+
+### 9.25.19
+* All met with client
+* Discussed the project plan. 
+> We will be sending a copy of the requirements document to James once finished to ensure we are on the right track with what is expected of the project.
