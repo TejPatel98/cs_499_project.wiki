@@ -12,13 +12,25 @@
 * Will need to setup development environment for project
 > Discussing the project, we all made sure we agreed on what the big user stories will be. Everyone seems to be on the same page as far as what is expected of the project.
 
+***
+
 ### 9.16.19
 * Installed VirtualBox and Vagrant on local machine
 * Reached out to James to setup ssh keys to get access to the CodeCommit repository
 > Tom will be helping to configure VirtualBox and Vagrant.
 
 
+***
+
 ### 9.23.19
 * Everyone on team now has development environment setup
 > The project plan is longer than I anticipated. Will meet again tomorrow to start. 
+
+
+***
+
+### 9.24.19
+* Met with Josh and Tej
+* Worked on the project plan
+> Made significant progress on requirements document. There are some discrepancies as to how the project will get the options for the project. Will be able to clear this up in the biweekly meeting with Don tomorrow.
 
