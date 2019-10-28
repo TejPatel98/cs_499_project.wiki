@@ -10,7 +10,13 @@
 * First meeting with team to discuss project w/o client
 * Contributed to discussion of User Stories
 * Will need to setup development environment for project
-> Discussing the project, we all made sure we agreed on what the big user stories will be.
+> Discussing the project, we all made sure we agreed on what the big user stories will be. Everyone seems to be on the same page as far as what is expected of the project.
+
+### 9.16.2019
+* Installed VirtualBox and Vagrant on local machine
+* Reached out to James to setup ssh keys to get access to the CodeCommit repository
+> Tom will be helping to configure VirtualBox and Vagrant.
+
 
 
  
