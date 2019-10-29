@@ -1,4 +1,82 @@
 # 9/11/2019
-* First Meeting with client
+* First Meeting with client  
+
+
 Our client discussed the details and requirements of the project. We will be creating a back test for options trading 
 based on past options data. The client will be providing us with a server and a CodeCommit repository. Development will be done in PHP.
+
+
+# 9/13/2019
+* Team Meeting to discuss project
+
+
+We talked about the project and made sure that everyone was on the same page as to what the project will require. We also began to discuss what some of the larger user stories will be.
+
+
+# 9/16/2019
+* Team Meeting to set up computers for development
+
+
+Installed Laravel, Vagrant, and VirtualBox on my computer and set up access to the provided repository.
+
+
+
+# 9/23/2019
+* Team Meeting to discuss Project Plan assignment
+
+
+We talked about our approach to complete the assignment which will require us to meet a few days this week to finish.
+
+
+# 9/24/2019
+* Me Justin and Tej worked on project plan
+
+
+The three of us worked together and got the majority of the assignment done. There are a few things we need to clear up with our client before finishing the assignment.
+
+
+# 9/25/2019
+* Team Meeting with client
+
+
+We discussed the project plan with our client and asked some questions we had about how options were being handled which gave us the information to finish the assignment.
+
+
+# 10/1/2019 & 10/2/2019
+* Individual Research
+
+
+I am not familiar with PHP so I am focusing on learning some of the fundamentals and syntax this week so that I ready to develop when we get the chance.
+
+
+# 10/9/2019
+* Team Meeting to work on Architecture Assignment
+
+
+
+We discussed the high level and detailed design for the assignment. Also we determined what tests would need to be used on the project.
+
+
+# 10/17/2019
+* Team meeting to work on architecture assignment
+* Met with client
+
+
+Our team finished the architecture document and met with our client to update him on the work that we have done so far. Now that the next assignment is the coding document, we plan to spend more time developing.
+
+
+# 10/22/2019
+* Team meeting to practice architecture presentation
+
+As a team, we updated the architecture PowerPoint and went over what we will be saying for the presentation.
+
+
+
+# 10/28/2019
+* Team Meeting
+
+
+
+We discussed what the next steps that need to be taken in the development process. I plan on working on updating the UI with Justin to make the portfolio setup page look a little better.
+ 
+
