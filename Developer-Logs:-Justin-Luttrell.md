@@ -72,3 +72,9 @@
 ## 10.28.19
 * Met with team to discuss current state of project
 > Tom has put some examples together that will make implementing features in PHP easier. I will likely be working with Josh to improve the user interface.
+
+***
+
+## 11.11.19
+* Implemented stock ticker tape, added ODDS branding, cleaned up navbar, validated form input, fixed input class bug
+> 
