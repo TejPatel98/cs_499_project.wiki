@@ -75,6 +75,29 @@
 
 ***
 
+## 10.30.19  
+* Met with client  
+> Updated client with where we are now regarding project progress. We decided to begin meeting weekly. James is supposed to give us a query to use to get options data.
+
+***
+
+## 11.2.2019  
+* Met with team at library.  
+* Discussed back-end logic for purchasing stocks 
+> Still waiting for James to get us the query. Researched possible javascript libraries for graph. ChartJS seems to be a popular library and will likely go with this.  
+
+***
+
+## 11.6.2019  
+* Met with client
+> Showed the client the current state of project.  
+
+***
+
+## 11.10.2019  
+* Met with team at the library  
+* Worked with Josh to develop bare-bones results page. This consisted of a line chart from the ChartJS library.
+
 ## 11.11.19
 * Implemented stock ticker tape, added ODDS branding, cleaned up navbar, validated form input, fixed input class bug
-> 
+> After talking with team, we decided that clicking the graph should show a table below the graph rather than a modal. Josh and I will develop this further.
