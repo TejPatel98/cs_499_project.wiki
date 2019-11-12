@@ -78,5 +78,48 @@ As a team, we updated the architecture PowerPoint and went over what we will be 
 
 
 We discussed what the next steps that need to be taken in the development process. I plan on working on updating the UI with Justin to make the portfolio setup page look a little better.
+
+
+# 10/30/2019
+* Team Meeting with Client
+* Team Meeting afterwards
+
+
+We showed our client the progress we have made so far and the plan for development for the next month. From now on, 
+we are going to start meeting every week. At the team meeting, we finished setting up some of the environments that we
+were having trouble with. 
+
+
+
+# 11/03/2019
+* Team Meeting at library
+
+
+As a team, we brainstormed and began implementing the algorithm to choose the 5 options. We are waiting on the client
+to send us a query which is needed to tell the option price. 
+
+
+# 11/06/2019
+* Team Meeting with client
+
+
+
+The client sent us the query we needed last night. Next team meeting, we are going to implement this. We cleared up some questions we had with the client and updated him on our current progress.
+
+
+# 11/10/2019
+* Team meeting at library
+
+
+During the meeting, Justin and I worked on getting the results page up. This includes displaying the portfolio value, a graph to show daily performance, and the net gain/loss value. We don't have the data needed for the graph yet, but we have everything set up to display the information once we have it.
+
+
+# 11/11/2019
+* Pair Programming with Justin
+
+
+Justin and I worked on updating the portfolio setup page so that it looks more professional. We also validated the user input to make sure the user is giving valid data. Error messages now show whenever the user gives an invalid input.
+
+
  
 
