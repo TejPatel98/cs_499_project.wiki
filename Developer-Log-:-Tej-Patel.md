@@ -23,9 +23,15 @@
 
 ---
 
-# 9.23.19
+# 9.22.19
+
 - I started reading upon the OVS database and the manual the client provided. 
 - I started reading up PHP.
+
+---
+
+# 9.23.19
+
 - By now we had all the programming environment setup on our machines.
 
 ---
@@ -39,8 +45,47 @@
 ---
 
 # 9.25.19
+
 - We met with the client and discussed the Project Plan.
 - We plan on sending the Project Plan to the client as well, so they can make sure that we are going in the right direction and if we needed to change anything. 
 
 ---
 
+# 9.26.19
+
+- Met with Justin and Josh to work on the Project Plan assignment.
+- We completed the assignment. 
+
+--- 
+
+# 10.9.19
+
+- The team met to start working on the Architecture Assignment.
+- Worked on the flow of the project and finalized a high level design of the project. 
+
+---
+
+# 10.10.19
+
+- Worked on the drawings that were necessary for our assignment. 
+
+---
+
+# 10.17.19
+
+- Met with the client for a while to discuss the current state of the project and our progress.
+- Met with Justin and Josh to work on the Architecture Assignment.
+- We put the assignment and powerpoint together. 
+
+---
+
+# 10.22.19
+
+- Met with Justin and Josh to practice the presentation.
+
+---
+
+# 10.28.19
+
+- Had a short team meeting.
+- We discussed what all progress each of us had made and what we all plan on doing next.
