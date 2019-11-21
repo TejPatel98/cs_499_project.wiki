@@ -88,16 +88,36 @@
 
 ***
 
-## 11.6.2019  
+## 11.6.19  
 * Met with client
 > Showed the client the current state of project.  
 
 ***
 
-## 11.10.2019  
+## 11.10.19  
 * Met with team at the library  
 * Worked with Josh to develop bare-bones results page. This consisted of a line chart from the ChartJS library.
 
 ## 11.11.19
 * Implemented stock ticker tape, added ODDS branding, cleaned up navbar, validated form input, fixed input class bug
-> After talking with team, we decided that clicking the graph should show a table below the graph rather than a modal. Josh and I will develop this further.
+> After talking with team, we decided that clicking the graph should show a table below the graph rather than a modal. Josh and I will develop this further. Will be meeting client on 11.13.19 and will ask what
+
+***
+
+## 11.12.19
+* Added on click functionality to graph
+* Developed a table for displaying results
+> Have now developed the results page to have the intended functionality of clicking on a point on the graph and opening the corresponding table below the chart. The data on the results page is random as of now. This means we will still need to implement AJAX requests for the back-end and develop the needed functionality to send the correct data back. Also will be meeting with the client on Wednesday 11.13.19 and will ask them to look over the front-end to see if anything needs changed or added to.
+
+## 11.13.19
+* Met with client
+* Demo'd the front-end project
+> Got feedback on the front-end of the project. Will need to add three more fields for the Portfolio Setup page. These are Maximum Number of Trades per Day, Minimum Trading Length, and Maximum Trading Length. The client also clarified which columns they want to see on the table for the results page.
+
+*** 
+
+11.17.19
+* Met with team at library
+* Made changes based on feedback
+> Josh and I added the input fields to the portfolio setup page and also the new columns for the results table. We then merged the results page branch to master and pulled down these changes on the server so they are live. This week we should try getting AJAX request working.
+
