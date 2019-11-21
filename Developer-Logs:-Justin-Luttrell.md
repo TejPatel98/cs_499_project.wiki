@@ -119,5 +119,5 @@
 11.17.19
 * Met with team at library
 * Made changes based on feedback
-> Josh and I added the input fields to the portfolio setup page and also the new columns for the results table. We then merged the results page branch to master and pulled down these changes on the server so they are live. This week we should try getting AJAX request working.
+> Josh and I added the input fields to the portfolio setup page and also the new columns for the results table. We then merged the results page branch to master and pulled down these changes on the server so they are live. This week we should try getting AJAX request working. Also, some refactoring should be done on the front-end code (could separate the JavaScript from the markup).
 
