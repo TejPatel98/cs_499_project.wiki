@@ -121,5 +121,35 @@ During the meeting, Justin and I worked on getting the results page up. This inc
 Justin and I worked on updating the portfolio setup page so that it looks more professional. We also validated the user input to make sure the user is giving valid data. Error messages now show whenever the user gives an invalid input.
 
 
- 
 
+# 11/13/2019
+* Team Meeting with client
+
+
+Our team met with our client to give a weekly update. We demonstrated to him the front end work that Justin I did earlier
+this week. I'll need to add in a couple more inputs which the client suggested (min and max trading length). Our client also told us what information he would like to see on the table in the results page. 
+
+
+# 11/17/2019
+* Team Meeting at library
+
+
+Today, Justin and I worked on implementing some of the requirements/suggestions that our client gave us from the last meeting. Next, we plan on connecting the front end with a request of data from the back end to fill the table. Right now though, there is no data there but we are going to go ahead and have it ready for when Tom and Tej set up the table of data in the backend.
+
+
+# 11/20/2019
+* Team Meeting with client
+
+
+
+We met with our client to provide him with a weekly update. Everything is going good so far. We just need to keep up the pace and finish strong. I think we are at a good point in our project where completing it seems feasible.
+
+
+
+
+# 11/21/2019
+* Pair Programming with Justin
+
+
+
+Justin and I are working on getting the results table set up so that we can request data (Ajax) from the backend when the user clicks on a point in the graph without having to reload the page.
