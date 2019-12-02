@@ -56,72 +56,93 @@
  
 ***
 
-## 10.17.19
+### 10.17.19
 * Completed the architecture assignment
 * Put presentation together.
 > Our group won't present until Wednesday 10/23 so we will need to meet again to practice
 
 ***
 
-## 10.22.19
+### 10.22.19
 * Practiced architecture presentation
 > I will be presenting on the user interface portion along with the current state and future plans of the project. Now that the requirements and architecture have been worked out I will be able to start implementing some of the user stories.
 
 ***
 
-## 10.28.19
+### 10.28.19
 * Met with team to discuss current state of project
 > Tom has put some examples together that will make implementing features in PHP easier. I will likely be working with Josh to improve the user interface.
 
 ***
 
-## 10.30.19  
+### 10.30.19  
 * Met with client  
 > Updated client with where we are now regarding project progress. We decided to begin meeting weekly. James is supposed to give us a query to use to get options data.
 
 ***
 
-## 11.2.2019  
+### 11.2.2019  
 * Met with team at library.  
 * Discussed back-end logic for purchasing stocks 
 > Still waiting for James to get us the query. Researched possible javascript libraries for graph. ChartJS seems to be a popular library and will likely go with this.  
 
 ***
 
-## 11.6.19  
+### 11.6.19  
 * Met with client
 > Showed the client the current state of project.  
 
 ***
 
-## 11.10.19  
+### 11.10.19  
 * Met with team at the library  
 * Worked with Josh to develop bare-bones results page. This consisted of a line chart from the ChartJS library.
 
-## 11.11.19
+### 11.11.19
 * Implemented stock ticker tape, added ODDS branding, cleaned up navbar, validated form input, fixed input class bug
 > After talking with team, we decided that clicking the graph should show a table below the graph rather than a modal. Josh and I will develop this further. Will be meeting client on 11.13.19 and will ask what
 
 ***
 
-## 11.12.19
+### 11.12.19
 * Added on click functionality to graph
 * Developed a table for displaying results
 > Have now developed the results page to have the intended functionality of clicking on a point on the graph and opening the corresponding table below the chart. The data on the results page is random as of now. This means we will still need to implement AJAX requests for the back-end and develop the needed functionality to send the correct data back. Also will be meeting with the client on Wednesday 11.13.19 and will ask them to look over the front-end to see if anything needs changed or added to.
 
-## 11.13.19
+***
+
+### 11.13.19
 * Met with client
 * Demo'd the front-end project
 > Got feedback on the front-end of the project. Will need to add three more fields for the Portfolio Setup page. These are Maximum Number of Trades per Day, Minimum Trading Length, and Maximum Trading Length. The client also clarified which columns they want to see on the table for the results page.
 
 *** 
 
-11.17.19
+### 11.17.19
 * Met with team at library
 * Made changes based on feedback
 > Josh and I added the input fields to the portfolio setup page and also the new columns for the results table. We then merged the results page branch to master and pulled down these changes on the server so they are live. This week we should try getting AJAX request working. Also, some refactoring should be done on the front-end code (could separate the JavaScript from the markup).
 
 ***
 
-11.21.19
+### 11.21.19
 * Refactored code to remove JavaScript from markup and put it into separate files
+
+***
+
+### 11.22.19
+* Met with Josh and Tej at library
+* Wrote pseudo-code for overall algorithm
+* Decided on a data structure for result
+> In meeting today we realized that adding the data to the tables the client provided wouldn't be necessary and would over-complicate the project. It will suffice to build a data structure that can hold all data relevant to the simulation that can be passed to the front end as JSON. 
+
+***
+
+### 12.2.19
+* Met with team at library
+* Setup phpunit testing files.
+* Began writing unit test for getPriceHistory method. Will need to wait for final version of this method to finish writing test.
+* Tom sent result data to front-end, so Josh and I refactored the random data for the results page to show the actual data.
+> Will likely meet with client tomorrow to demo what we have. I have three blockers for completing the printing of the actual results. The stock symbol will need to be included in the result data structure along with the strike price. Also, the current price sometimes isn't present (null), so will need to discuss with team about getting consistent price data.
+
+
