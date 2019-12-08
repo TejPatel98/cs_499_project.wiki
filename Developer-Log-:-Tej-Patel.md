@@ -149,3 +149,67 @@
 - We discussed and drafted up a pseudo code for keeping track of the options, portfolio value and he cash balance.
 
 ---
+
+# 11.29.19
+
+- Worked on data structure design that would feed the data to the front end.
+- Started writing up the code for keeping track of the portfolio value. 
+
+---
+
+# 12.1.19 
+
+- Had a team meeting.
+- Integrated all the data. It meant that after the implementation of the the getting the correct option selection working and getting the price history working, all the data can be found in a nested associative array. Now that we ha all the data, it could be manipulated and worked around with in a way that would help us calculate all that we needed for the project.
+
+---
+
+# 12.2.19
+
+- Had a meeting with the client.
+- We discussed about our progress and what all data and calculations we have ready for the project.
+
+---
+
+ # 12.3.19
+
+- Implemented the code and calculations for the Portfolio Value.
+- We could now keep a track of the portfolio value and the balance. 
+- The front end was also able to display All the data.
+
+---
+
+# 12.4.19
+
+- Implemented the function to get the Options data for each day. This was a way for us to better see what options for us to visualize the options we bought on each respective day.
+
+---
+
+# 12.5.19
+
+- Me with the client.
+- Don and James informed about the fields we were missing and pointed the faults we had in our calculations. 
+- Worked on adding the data the client asked for to the data structure being provided to the front end.
+---
+
+# 12.6.19
+
+- Updated the functions so that they would accommodate extra data values that the client asked for.
+- Finished the functionality to track the portfolio value.
+
+---
+
+# 12.7.19
+
+- Met with the team and trouble shooted some minor calculation errors. 
+- Changed the data structure to best fit the front end code requirements.
+
+---
+
+# 12.8.19
+
+- Had a team meeting. 
+- I worked out the issue regarding the final balance not being updated correctly when the option would expire and the amount had to be added back to the cash balance. 
+- We worked on the final presentation. 
+
+---
