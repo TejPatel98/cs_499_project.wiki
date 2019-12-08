@@ -89,3 +89,63 @@
 
 - Had a short team meeting.
 - We discussed what all progress each of us had made and what we all plan on doing next.
+
+---
+
+# 10.30.19
+
+- Met with the client.
+- Discussed on what needs to be done next. 
+
+---
+
+# 11.2.19 
+
+- The team met and discussed on the options’ buying strategy. 
+- We discussed on the logic for the backend. 
+
+---
+
+# 11.6.19
+
+- Had a meeting with the client and discussed our progress and along with our logic.
+
+---
+
+# 11.10.19
+
+- Had a team meeting at the library. 
+- I worked on the back end got the option selection working. 
+
+---
+
+#11.12.19
+
+- I worked on the backend logic and created a function that would select the specified number of maximum trades that the user inputs at the start.
+- Now the program was able to select the correct options from the scan and select 1 trade each from the option that would be executed for each day.
+
+
+# 11.13.19
+
+- Had a meeting with the client.
+- Demoed the front end and the backend data results that we obtained by working on the backend for the past week.
+
+# 11.17.19
+
+- Our weekly team meeting at the library.
+- Made certain changes to the code based on the end back from the client. 
+
+---
+
+# 11.18.19
+
+- I implemented the logic that would select 1 trade for each day of the valid trading day in the provided date range.
+
+---
+
+# 11.22.19
+
+- Josh, Justin and I met at the library.
+- We discussed and drafted up a pseudo code for keeping track of the options, portfolio value and he cash balance.
+
+---
