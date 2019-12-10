@@ -153,3 +153,42 @@ We met with our client to provide him with a weekly update. Everything is going 
 
 
 Justin and I are working on getting the results table set up so that we can request data (Ajax) from the backend when the user clicks on a point in the graph without having to reload the page.
+
+
+# 11/24/2019
+* Team Meeting at Library
+
+Today we decided on how we were going to store and track the data we are receiving from our queries. Initially, we thought that we would store the data into a database but now we think we should just a json format. We wrote the pseudo-code for the data structure and how we are going to track the values. 
+
+# 12/01/2019
+* Team Meeting at Library
+
+Since the coding assignment is coming up, we worked to get testing set up. Also, we updated the front-end to show actual data rather than random info.
+
+# 12/02/2019
+* Team Meeting with client
+
+Today we showed our client the status of our project. We are getting close to completing everything. However, our client noticed that we were doing a few calculations wrong so we will be fixing these shortly.
+
+# 12/03/2019
+* Team Meeting at Library
+
+We finished up most of the large requirements today. Everything is pretty much done other than adding in another scan program and the buy put investment strategy.
+
+
+# 12/05/2019
+* Team Meeting with client
+
+Our last meeting with our client went well. We showed him our completed project (for the most part) and he told us about the purpose of it.
+
+
+# 12/08/2019
+* Team Meeting at library
+
+Our last team meeting consisted of us putting together the final presentation slides and making sure that we each knew what to say. This has been a great project with a great group of people. I'm glad we were able to finish the project! It was a lot of fun!
+
+
+
+
+
+
