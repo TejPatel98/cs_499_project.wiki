@@ -138,11 +138,44 @@
 
 ***
 
-### 12.2.19
+### 12.1.19
 * Met with team at library
 * Setup phpunit testing files.
 * Began writing unit test for getPriceHistory method. Will need to wait for final version of this method to finish writing test.
 * Tom sent result data to front-end, so Josh and I refactored the random data for the results page to show the actual data.
 > Will likely meet with client tomorrow to demo what we have. I have three blockers for completing the printing of the actual results. The stock symbol will need to be included in the result data structure along with the strike price. Also, the current price sometimes isn't present (null), so will need to discuss with team about getting consistent price data.
+
+***
+
+### 12.2.19
+* Met with team in class
+* Team met with client and then at library after
+* In class, I helped Blake set up his environment to write PHPUnit tests
+> When meeting with Don, we showed him the calculations we have performed and the CSV file. He checked our math and found some errors. Also, he pointed out some more columns that needed to be shown on the table that I will need to add in. 
+> Focused on finishing getting Blake set up with writing unit tests. I started to add those columns mentioned above into the table, but ran out of time and will pick up here tomorrow. 
+ 
+***
+
+### 12.3.19
+* Met with team at FPAT. 
+> After waiting on Tom and Tej to make their back end changes, I was able to add the newly requested columns to the table. At the end of the meeting, we merged everything to the master branch and also did a pull on the staging server so that the changes were live. 
+
+***
+
+### 12.5.19
+* Met with client. 
+> Don noticed one small outstanding error that we will need to fix, but it was interesting when he gave us insight into how he was going to use the project. 
+
+***
+
+### 12.7.19
+* Met with team at my apartment. 
+> Worked on getting the last outstanding bug fixed. Tom will also be adding the functionality for the "put strategy."
+
+***
+
+### 12.8.19
+* Met with team at library. 
+> Put final presentation together. I built a new architecture image to look more professional. We merged the remaining changes to master and pulled those on the staging server. This project is complete. I will practice the presentation for tomorrow. 
 
 
